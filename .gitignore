@@ -1,0 +1,14 @@
+# Build folders
+cmake-build-*/
+build/
+out/
+
+# Binaries
+*.o
+*.out
+*.exe
+
+# CLion / JetBrains IDE files
+.idea/
+*.iml
+
